@@ -1,0 +1,662 @@
+/* text/css responsive.css ( ASCII text, with CRLF line terminators ) */
+/* Large Deveice: 1280px. 
+=======================================================================
+=======================================================================
+*/
+@media (max-width: 400px) {
+    .necklaceowl .owl-stage {
+      margin-left: -50px; /* Equal to your stagePadding */
+    }
+    
+    .necklaceowl .owl-item:first-child {
+      margin-left: 0px; /* Restore spacing only for first item */
+    }
+
+    .necklaceowl .owl-item:last-child {
+      margin-right: 0px; /* Restore spacing only for last item */
+    }
+  }
+
+@media only screen and (min-width: 992px) and (max-width: 1200px) {
+    .addcharmtext {
+        padding: 10px 11px;
+        font-weight: 500;
+        font-size: 8px;
+        margin: 0;
+    }
+
+    .charmnecklace {
+        width: 60px;
+        height: 60px;
+        font-size: 10px;
+    }
+
+    .charm-place1 {
+        top: 35%;
+        left: 0%;
+    }
+
+    .charm-place2 {
+        top: 60%;
+        left: 6%;
+    }
+
+    .charm-place3 {
+        top: 80%;
+        left: 20%;
+    }
+
+    .charm-place4 {
+        top: 90%;
+        left: 42%;
+    }
+
+    .charm-place5 {
+        top: 80%;
+        right: 20%;
+    }
+
+    .charm-place6 {
+        top: 60%;
+        right: 6%;
+    }
+
+    .charm-place7 {
+        top: 35%;
+        right: 0%;
+    }
+
+    .charmbracelate-place {
+        grid-template-columns: repeat(8, 1fr);
+        gap: 8px;
+    }
+
+    .charmbracelate-place div {
+        height: 70px;
+        width: 100%;
+        text-align: center;
+        border: 3px dotted #b2ab7a6b;
+        cursor: pointer;
+    }
+
+    .phonecharm-place {
+        top: 90%;
+        left: 40%;
+        position: absolute;
+        width: 80px;
+        height: 90px;
+        border: 3px dotted #b2ab7a6b;
+    }
+
+}
+
+
+/* Tablet Layout: 768px. 
+========================================================================
+========================================================================
+*/
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+    .divider-area.divider-about-area {
+        background-color: #ffefef;
+        padding: 60px 60px;
+    }
+
+    .charmnecklace {
+        width: 60px;
+        height: 60px;
+        font-size: 10px;
+    }
+
+    .charm-place1 {
+        top: 35%;
+        left: 0%;
+    }
+
+    .charm-place2 {
+        top: 60%;
+        left: 6%;
+    }
+
+    .charm-place3 {
+        top: 80%;
+        left: 20%;
+    }
+
+    .charm-place4 {
+        top: 90%;
+        left: 42%;
+    }
+
+    .charm-place5 {
+        top: 80%;
+        right: 20%;
+    }
+
+    .charm-place6 {
+        top: 60%;
+        right: 6%;
+    }
+
+    .charm-place7 {
+        top: 35%;
+        right: 0%;
+    }
+
+
+
+    .phonecharm-place {
+        /* top: 90%;
+        left: 43%; */
+        position: absolute;
+        width: 80px;
+        height: 90px;
+        border: 3px dotted #b2ab7a6b;
+    }
+
+
+    .charmbracelate-place div .addcharmtext{
+        padding: 5px 5px !important;
+        font-weight: 500;
+        font-size: 8px;
+        margin: 0 !important;
+      }
+
+
+      .product-details {
+        margin-left: 0rem;
+        /* padding: 0; */
+        margin-top: 60px;
+
+    }
+
+
+
+}
+
+
+@media (min-width: 576px) {
+    #upgradeModal .modal-dialog{
+        max-width: 400px !important;
+    }
+    #stockModal .modal-dialog{
+        max-width: 350px !important;
+    }
+    
+}
+
+
+/* Mobile Layout: 320px. 
+=====================================================================
+=====================================================================
+*/
+
+@media only screen and (max-width: 767px) {
+    .mobview{
+        display: block;
+    }
+    .webview{
+        display: none;
+    }
+    .searchform {
+        border-radius: 8px;
+        margin: 7px 0px;
+        position: relative;
+        height: 50px;
+    }
+    .searchform .btn-closeicon {
+        font-size: 13px;
+    }
+    
+    .cart-total p {
+        font-size: 16px;
+        font-weight: normal;
+        margin-bottom: 15px;
+        text-align: left;
+        font-family: "arial";
+        margin-left: 7px;
+        color: #6c6c6c;
+    }
+
+    .btn-search {
+        background-color: #eab4c0;
+        color: white;
+        border-radius: 5px;
+        padding: 7px 15px;
+        border: none;
+        transition: all 0.3s ease;
+    }
+    
+    .productdetailsdropdown button span img{
+        width: 40px;
+    }
+
+    .quantity-control button.add-to-cart {
+        /* background: #fbbdcb; */
+        color: #fff;
+        border: none;
+        padding: 10px 55px !important;
+        font-size: 21px !important;
+        cursor: pointer;
+        border-radius: 2px;
+    }
+    .cart-section{
+        margin-top: 20px;
+    }
+    .cradial1buttonmain{
+        padding: 10px 70px !important;
+        font-size: 20px !important;
+        text-align: center;
+        margin: 0 auto;
+        display: block;
+    }
+
+    .productdetailaccordian p {
+        padding: 8px 9px;
+        border: 2px solid #fbbdcb;
+        margin-right: 5px;
+        border-radius: 6px;
+        font-size: 13px;
+        text-align: center;
+    }
+
+    .product-details {
+        margin-left: 0rem;
+        /* padding: 0; */
+        margin-top: 0px;
+
+    }
+    .additional-info .product-details h1{
+        font-size: 17px;
+        
+    }
+    .additional-info .product-details span{
+        font-size: 15px;
+        
+    }
+    .additional-info .product-details .price {
+        font-size: 17px;
+    }
+
+    .quantity-control button {
+        border: none;
+        padding: 10px 7px;
+        cursor: pointer;
+        font-size: 13px;
+    }
+
+    .letters {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 10px;
+        margin: 10px 0;
+    }
+
+    .video-content iframe {
+        width: 100% !important;
+        /* height: 300px; */
+    }
+
+    .divider-area.divider-about-area {
+        padding: 50px 0;
+    }
+
+    .divider-area.divider-about-area .divider-about-content {
+        display: block;
+    }
+
+    .divider-area.divider-about-area .divider-about-content .divider-content {
+        max-width: 100%;
+        width: 100%;
+        margin-bottom: 79px;
+        margin-top: 0;
+    }
+
+
+    .divider-area.divider-about-area .divider-about-content .video-content {
+        padding-left: 0px;
+        width: 100%;
+    }
+
+
+    .subcat-image img {
+        width: 100% !important;
+        height: auto;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    .sub-cat-product .item p {
+        font-size: 12px;
+        font-weight: 600;
+        color: #303030;
+    }
+
+    /* footer */
+    .signupandsave .signuptitle {
+        /* background-color: #eab4c0; */
+        text-align: center;
+        color: #fff;
+        padding: 15px 0;
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+    .signupicon .btn-social {
+        font-size: 35px;
+        /* color: #eab4c0; */
+        margin-right: 30px;
+        margin-left: 30px;
+    }
+
+    .signupicon .fmenu {
+        font-size: 15px;
+        margin: 7px 15px 7px;
+        
+    }
+
+    .necklace-cat p {
+        
+        font-weight: 500;
+        font-size: 13px;
+    }
+
+
+
+    /* charm */
+    /* .charm-place li div {
+        height: 100px;
+        width: 68px;
+        text-align: center;
+        border: 3px dotted #b2ab7a6b;
+        cursor: pointer;
+    } */
+
+    .charm-place {
+        display: flex !important;
+        justify-content: center !important; 
+        align-items: center !important;      
+        gap: 8px !important;                 
+        flex-wrap: wrap !important;          
+        padding: 0 !important;
+        margin: 0 !important;
+        list-style: none !important;
+        margin-bottom: 25px !important;
+        margin-top: 20px !important;
+    }
+    .close-btn {
+        position: absolute;
+        top: -5px;
+        right: -5px;
+        font-size: 24px;
+        color: #555;
+        cursor: pointer;
+        background: #fddde6;
+        padding: 0px 10px;
+        border-radius: 24px;
+        z-index: 1;
+    }
+    #viewproduct .charm-place li div {
+        height: 55px;
+        width: 30px;
+        text-align: center;
+        /*border: 3px dotted #fbbdcb;*/
+        cursor: pointer;
+        position: relative;
+    }
+    .charm-place li div {
+        height: 70px;
+        width: 60px;
+        text-align: center;
+        border: 3px dotted #b2ab7a6b;
+        cursor: pointer;
+    }
+
+    .charm-place li div::before {
+        content: "Tap\A to \A add";
+        position: absolute;
+        font-size: 11px;
+        top: 13px;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        white-space: pre-line;
+        z-index: -1;
+        color: #d0d0d0;
+    }
+    .charm-place li .removecharm, .necklacecustomise .removecharm, .phonecharm-place .removecharm, .WatchCharm-place .removecharm, .beadedbracelet-place .removecharm {
+        position: absolute;
+        background: none;
+        border: none;
+        left: 0;
+        right: 0;
+        bottom: -20px;
+        z-index: 11;
+        font-size: 14px;
+    }
+
+    .necklacecustomise {
+        position: relative;
+        width: 90%;
+        max-width: 450px;
+        margin: 15% auto;
+    }
+    .charmnecklace .charm-slot {
+        width: 70px;
+        height: 70px;
+    }
+
+    .addcharmtext {
+        /* padding: 19px 11px !important; */
+        /* font-weight: 500; */
+        font-size: 12px !important;
+        margin: 0;
+    }
+    .phonecharmtext{
+         padding: 19px 11px !important;
+    }
+
+/* 
+    .charmnecklace {
+        width: 65px;
+        height: 65px;
+        font-size: 10px;
+    } */
+
+    .charm-place1 {
+        top: 71%;
+        left: 4%;
+    }
+
+    .charm-place2 {
+        top: 82%;
+        left: 14%;
+    }
+
+    .charm-place3 {
+        top: 90%;
+        left: 26%;
+    }
+
+    .charm-place4 {
+        top: 94%;
+        left: 42%;
+    }
+
+    .charm-place5 {
+        top: 89%;
+        right: 20%;
+    }
+
+    .charm-place6 {
+        top: 81%;
+        right:9%;
+    }
+
+    .charm-place7 {
+        top: 71%;
+        right: 1%;
+    }
+    .charm-place8 {
+        top: 59%;
+        left: -2%;
+    }
+    .charm-place9 {
+        top: 60%;
+        right: -4%; 
+    }
+
+    .charm-place8-1 { top: 85%; left: 19%; }
+    .charm-place8-2 { top: 92%; left: 34%; }
+    .charm-place8-3 { top: 92%; right: 30%;  }
+    .charm-place8-4 { top: 84%; right: 15%;  }
+    .charm-place8-5 { top: 76%; left: 7%; }
+    .charm-place8-6 { top: 74%; right: 5%;;}
+    .charm-place8-7 { top: 62%; right: -3%;  }
+    .charm-place8-8 { top: 65%; left: -2%; }
+    
+    .charm-place6-1 { top: 83%; left: 15%;;}
+    .charm-place6-2 { top: 91%; left: 31%;   ;}
+    .charm-place6-3 { top: 91%; right: 29%;    ;}
+    .charm-place6-4 { top: 84%; right: 14%;    ;}
+    .charm-place6-5 { top: 73%; left: 5%;     }
+    .charm-place6-6 { top: 74%; right: 2%;    ;}
+
+    .charm-place1-1{
+        top: 94%;
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+      }
+
+    .charm-place2-1 { top: 88%; left: 20%;}
+    .charm-place2-2 { top: 88%; right: 20%;;}
+
+    .charm-place3-1 { top: 85%; left: 15%;}
+    .charm-place3-2 { top: 93%; left: 38%;  }
+    .charm-place3-3 { top: 86%; right: 16%;;}
+
+
+    .charm-place4-1 { top: 79%; left: 7%;     }
+    .charm-place4-2 { top: 90%; left: 27%;}
+    .charm-place4-3 { top: 90%; right: 25%;  }
+    .charm-place4-4 { top: 76%; right: 6%;      }
+
+    
+    .charm-place5-1 { top: 77%; left: 6%;}
+    .charm-place5-2 { top: 87%; left: 18%;}
+    .charm-place5-3 { top: 93%; left: 38%;  }
+    .charm-place5-4 { top: 87%; right: 18%;;}
+    .charm-place5-5 { top: 75%; right: 4%;;}
+
+
+    /* customecharmbracelate */
+
+    .charmbracelate-place div {
+        height: 70px;
+        width: 100%;
+        text-align: center;
+        border: 3px dotted #b2ab7a6b;
+        cursor: pointer;
+    }
+
+    .pcdetails{
+                margin-top: 25px;
+                margin-bottom: 0px;
+    }
+
+
+
+    .phonecharm-place {
+        /* top: 94%;
+        left: 41%; */
+        /* top: 63%; */
+        top: 75%;
+        left: 4px;
+        right: 0;
+        margin: 0 auto;
+        position: absolute;
+        width: 80px;
+        height: 90px;
+        border: 3px dotted #b2ab7a6b;
+    }
+
+        .thread-img {
+            width: 30%;
+            /* height: auto; */
+            margin: 10% auto;
+            /* max-width: 100px; */
+            /* display: block; */
+            padding-left: 15px;
+            margin-top: 0;
+        }
+
+
+    .charmbracelate-place div .addcharmtext{
+        padding: 5px 5px !important;
+        font-weight: 500;
+        font-size: 8px;
+        /* margin: 0; */
+      }
+
+      .charmbracelate-place div .addcharmtext {
+        margin-top: 1rem;
+    }
+
+    .product-section{
+        padding: 0;
+        margin: 0;
+    }
+    .orderdetail .product-title {
+        font-size: 18px;
+        color: #7c7c7c;
+        margin: 5px 0;
+        font-family: "century schoolbook";
+    }
+    .orderdetail .product-subtitle {
+        font-size: 13px;
+    }
+    .orderdetail .orderstatus{
+        font-size: 15px;
+    }
+    .custom-toggle-btn{
+        font-size: 14px
+    }
+    .orderdetail table tr td {
+        font-family: "calibri-regular";
+        color: #383838;
+        font-size: 14px;
+    }
+    .orderdetail table tr td h5{
+        font-size: 14px;
+    }
+    .orderdetail table tr td strong{
+        font-size:16px;
+    }
+    
+
+}
+
+/* Wide Mobile Layout: 480px. 
+=====================================================================
+=====================================================================
+*/
+
+@media only screen and (min-width: 576px) and (max-width: 767px) {
+
+
+    .quantity-control button.add-to-cart {
+        background: #fbbdcb;
+        color: #fff;
+        border: none;
+        padding: 10px 17px;
+        font-size: 12px;
+        cursor: pointer;
+        border-radius: 2px;
+    }
+
+    .divider-area.divider-about-area {
+        padding: 80px 0;
+    }
+
+}

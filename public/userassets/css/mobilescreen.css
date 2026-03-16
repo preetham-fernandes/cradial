@@ -1,0 +1,274 @@
+@media (max-width: 768px) {
+    .cart-item {
+        /* flex-direction: column; 
+        align-items: flex-start;  */
+    }
+    .mobcart{
+        /* margin-top: 20px; */
+        flex-direction: column; 
+        align-items: flex-start; 
+    }
+
+    .mobcart .quantity{
+        margin-top: 30px;
+    }
+    .mobcart img{
+        margin-left: 35px !important;
+    }
+    .cart-item-details p {
+        margin: 5px 0;
+        color: gray;
+        font-size: 12px;
+    }
+
+    .cart-item-details .price {
+        color: #333;
+        font-size: 14px !important;
+    }
+    .cart-item img {
+        
+        margin-left: 0px;
+    }
+    .cart-item img.prouct {
+        width: 100%;
+        margin-left: 0px;
+    }
+
+    .quicklinks{
+        flex-direction: column; 
+     
+    }
+}
+@media (max-width: 580px) {
+
+    .offerheading{
+        font-size: 12px;
+    }
+
+    .bannerslider .item img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+      }
+      
+    .categorysec .caticon {
+        display: grid;
+        font-size: 11px;
+        font-weight: 600;
+        color: #e5a3a3;
+        text-align: center;
+        margin-right: 20px;
+    }
+
+
+    .necklacesec .sectiontitlediv {
+        text-align: center;
+        margin-top: 0px;
+        margin-bottom: 20px;
+    }
+    .necklacesec .sectiontitlediv h2 {
+        font-size: 19px;
+        /* line-height: 1.5; */
+    }
+
+    .necklacesec .necklaceowl .neckdescription .necklacename {
+        font-size: 14px;
+
+        font-weight: 600;
+        
+    }
+    .necklacesec .necklaceowl .neckdescription .necklacedesc {
+        font-size: 10px;
+        /* font-weight: 600; */
+        
+    }
+    .necklacesec .necklaceowl .neckdescription .necklaceprice{
+        font-size: 14px;
+        font-weight: 600;
+        
+    }
+    .charmspendantsec .cbox {
+        width: 17%;
+        text-align: center;
+        /* margin-right: 50px; */
+        margin: 0 10px;
+    }
+    .categoryimagesec .categoryimagebox span {
+        position: absolute;
+        bottom: 0 !IMPORTANT;
+        top: auto;
+    }
+
+    
+    .faqsec .faqtitlediv {
+        /* background-color: #eab4c0; */
+        text-align: center;
+        color: #fff;
+        padding: 18px 0;
+        font-size: 18px;
+    }
+    .faqsec .accordion-button {
+        justify-content: center;
+        padding-right: 1rem;
+        font-size: 15px;
+    }
+    .faqsec .accordion-body{
+        font-size: 13px;
+    }
+    .signupandsave .signuptitle {
+        /* background-color: #eab4c0; */
+        text-align: center;
+        color: #fff;
+        padding: 15px 0;
+        font-size: 17px;
+        font-weight: 600;
+    }
+    .signupicon .btn-social {
+        /* font-size: 32px; */
+        /* color: #eab4c0; */
+        /* margin-right: 30px;
+        margin-left: 30px; */
+    }
+    .signupicon .btn-social img{
+        width: 55px;
+    }
+    .footertext span{
+        font-size: 13px;
+    }
+    .logo img {
+        width: 100px;
+    }
+    .charmspendantsec .cbox span{
+    
+        font-size: 14px;
+        line-height: 1.2;
+        margin: 5px 0;
+        display: inline-block;
+    }
+    .bannersec {
+        margin-top: 10px;
+        margin: 0px 0 0 0;
+    }
+    .bannersec img{
+        height: 165px;
+        object-fit: cover;
+    }
+
+    .categoryimagesec .categoryimagebox {
+        position: relative;
+        margin: 12px 0;
+    }
+
+    .circle-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100px;
+        height: 100px;
+        /* border: 3px dashed #f3b6c3;
+        border-radius: 50%; */
+        /* text-decoration: none; */
+        font-size: 14px;
+        color: gray;
+        text-align: center;
+        font-weight: bold;
+        background: white;
+        margin-top: 65px;
+    }
+
+    .category-section-heading h2 {
+        font-size: 16px;
+       
+    }
+
+    .chrambracletsection h2 {
+       
+        font-size: 20px !important;
+    }
+
+    .picknoimg h2 {
+        font-size: 18px !important;
+    }
+    .chrambracletsection .scrolldown {
+        font-family: "Algerian";
+        font-size: 18px !important;
+        color: #878787;
+    }
+
+    .category-section-heading img{
+        width: 120px;
+    }
+
+    .charm-section-heading img {
+        height: 15px;
+    }
+    
+    .charm-section-heading h2 {
+        font-size: 16px;
+        margin-top: 3px;
+        margin-bottom: 3px;
+    }
+    .charm-section-heading p {
+       
+        font-size: 14px;
+    }
+   
+    
+    .chain-img {
+        top: -5%;
+    }
+  
+    .product_detail .owl-nav .owl-prev {
+        position: absolute;
+        top: 35%;
+        left: 0;
+        background: #fff !important;
+        width: 30px;
+        height: 40px;
+        font-size: 30px !important;
+        padding: 8px;
+    }
+
+    .product_detail .owl-nav .owl-next {
+        position: absolute;
+        top: 35%;
+        right: 0;
+        background: #fff !important;
+        width: 30px;
+        height: 40px;
+        font-size: 30px !important;
+        padding: 8px;
+    }
+    
+    .product_detail .owl-nav .owl-prev, .product_detail .owl-nav .owl-next {
+        background-color: #fff;
+    }
+    .filterSort {
+        margin: 15px;
+        font-size: 15px;
+        padding: 10px 15px;
+        border: none;
+        background: #fff4ec;
+        color: #7a7a7a;
+        cursor: pointer;
+        border-radius: 3px;
+    }
+    .necklaceowl .neckimg .btn-hearticon {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        /* background: #f5f5f5;
+        padding: 3px 6px; */
+        /* border-radius: 20px;
+        font-size: 15px; */
+    }
+    .necklaceowl .neckimg .btn-hearticon img {
+        width: 22px;
+    }
+    .btn-lineicon img {
+        width: 24px;
+    }
+    .righticons .btn-searchicon img, .righticons .btn-bagicon img {
+        width: 24px;
+    }
+}
